@@ -1,2 +1,17 @@
 server:
   port: 8081
+
+spring:
+  mongodb:
+    uri: mongodb://root:root@localhost:27017/auth_db?authSource=admin
+  data:
+    mongodb:
+      auto-index-creation: true
+
+jwt:
+  signer-key: ${JWT_SIGNER_KEY}
+  access-duration: 900
+  refresh-duration: 604800
+
+cookie:
+  secure: false
