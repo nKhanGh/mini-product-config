@@ -4,6 +4,8 @@ server:
 spring:
   mongodb:
     uri: mongodb://root:root@localhost:27018/user_db?authSource=admin
+    representation:
+      uuid: standard
   data:
     mongodb:
       auto-index-creation: true
