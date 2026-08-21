@@ -1,2 +1,16 @@
 server:
   port: 8082
+
+spring:
+  mongodb:
+    uri: mongodb://root:root@localhost:27018/user_db?authSource=admin
+  data:
+    mongodb:
+      auto-index-creation: true
+
+jwt:
+  signer-key: ${JWT_SIGNER_KEY}
+
+services:
+  auth:
+    url: http://localhost:8081
