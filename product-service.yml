@@ -13,3 +13,13 @@ spring:
 
 jwt:
   signer-key: ${JWT_SIGNER_KEY}
+
+app:
+  sqs:
+    endpoint: http://localhost:4566
+    region: ap-southeast-1
+    access-key: test
+    secret-key: test
+    cart-add-queue-name: cart-add-events
+    cart-remove-queue-name: cart-remove-events
+    poll-delay-ms: 1000
