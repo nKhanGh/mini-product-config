@@ -1,2 +1,15 @@
 server:
   port: 8083
+
+spring:
+  mongodb:
+    uri: mongodb://root:root@localhost:27019/product_db?authSource=admin
+    representation:
+      uuid: standard
+
+  data:
+    mongodb:
+      auto-index-creation: true
+
+jwt:
+  signer-key: ${JWT_SIGNER_KEY}
