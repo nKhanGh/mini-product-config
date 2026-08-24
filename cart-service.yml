@@ -1,2 +1,28 @@
 server:
   port: 8084
+
+spring:
+  mongodb:
+    uri: mongodb://root:root@localhost:27020/cart_db?authSource=admin
+    representation:
+      uuid: standard
+
+  data:
+    mongodb:
+      auto-index-creation: true
+
+jwt:
+  signer-key: ${JWT_SIGNER_KEY}
+
+services:
+  product:
+    url: http://localhost:8083
+
+app:
+  sqs:
+    endpoint: http://localhost:4566
+    region: ap-southeast-1
+    access-key: test
+    secret-key: test
+    cart-add-queue-name: cart-add-events
+    cart-remove-queue-name: cart-remove-events
